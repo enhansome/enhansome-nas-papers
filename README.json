@@ -1622,10 +1622,10 @@
             "language": "Jupyter Notebook",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T16:02:30Z",
-            "open_issues": 2024,
+            "open_issues": 2025,
             "owner": "google-research",
             "repo": "google-research",
-            "stars": 39575,
+            "stars": 39590,
             "topics": [
               "ai",
               "machine-learning",
@@ -1871,7 +1871,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:50:02.968Z",
+    "last_updated": "2026-11-29T18:20:27.698Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Neural Architecture Search Papers",
